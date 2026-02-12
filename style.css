@@ -1,0 +1,53 @@
+* {
+  margin: 0px;
+ padding: 0px; 
+ box-sizing: border-box;
+} 
+body{
+    background-color: rgb(212, 94, 26);
+    color: white;
+}
+.nardine{
+    display: flex;
+    background-color: rgb(161, 66, 3);
+    color: white;
+    font-size: 30px;
+}
+.nardine .Software{
+    padding-top: 90px;
+}
+.box{
+    display: flex;
+}
+h2{
+    padding-top: 40px;
+    padding-left: 90px;
+    font-size: 70px;
+}
+.box .list {
+    font-size: 30px;
+    padding-top: 30px;
+    padding-left: 80px;
+}
+.ima{
+    display: flex;
+    /* background-color: blueviolet; */
+    
+    justify-content: space-around;
+
+}
+.Contact{
+    text-align: right;
+font-size: 40px;
+}
+.imagehon{
+    /* background-color: greenyellow; */
+    height: 150vh;
+}
+.hon{
+    padding-top: 400px;
+    font-size: 3.2rem;
+}
+
+
+
